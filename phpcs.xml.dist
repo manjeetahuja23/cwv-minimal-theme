@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="CWV Minimal">
+	<description>WordPress coding standards for the CWV Minimal theme.</description>
+	<file>theme</file>
+	<arg name="extensions" value="php"/>
+	<rule ref="WordPress"/>
+</ruleset>

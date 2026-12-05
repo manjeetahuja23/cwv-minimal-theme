@@ -1,0 +1,1215 @@
+{
+  "generatedFrom": "Lighthouse JSON numericValue fields",
+  "baseline": {
+    "home-mobile": {
+      "file": "home-mobile.json",
+      "requestedUrl": "http://127.0.0.1:8080/",
+      "finalUrl": "http://127.0.0.1:8080/",
+      "lighthouseVersion": "12.8.2",
+      "fetchTime": "2026-12-05T05:00:01.341Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 963.2053000000001,
+        "largestContentfulPaintMs": 963.2053000000001,
+        "largestContentfulPaintDisplay": "1.0 s",
+        "cumulativeLayoutShift": 0,
+        "cumulativeLayoutShiftDisplay": "0",
+        "totalBlockingTimeMs": 0,
+        "totalBlockingTimeDisplay": "0 ms",
+        "speedIndexMs": 963.2053000000001,
+        "interactiveMs": 963.2053000000002
+      },
+      "lcpElement": {
+        "selector": "section.hero > div.container > picture > img",
+        "label": "Stylized dashboard with performance metrics."
+      },
+      "lcpPhasesMs": [
+        {
+          "phase": "TTFB",
+          "timingMs": 450.60265,
+          "percent": "47%"
+        },
+        {
+          "phase": "Load Delay",
+          "timingMs": 366.36848080351984,
+          "percent": "38%"
+        },
+        {
+          "phase": "Load Time",
+          "timingMs": 8.84817354762015,
+          "percent": "1%"
+        },
+        {
+          "phase": "Render Delay",
+          "timingMs": 137.3859956488601,
+          "percent": "14%"
+        }
+      ],
+      "lcpLazyLoadedScore": 0,
+      "renderBlocking": [
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/js/main.js?ver=1.0",
+          "wastedMs": 301
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0",
+          "wastedMs": 301
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0",
+          "wastedMs": 151
+        }
+      ],
+      "runWarnings": []
+    },
+    "home-desktop": {
+      "file": "home-desktop.json",
+      "requestedUrl": "http://127.0.0.1:8080/",
+      "finalUrl": "http://127.0.0.1:8080/",
+      "lighthouseVersion": "12.8.2",
+      "fetchTime": "2026-12-05T05:00:12.033Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screenEmulation": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 241.625,
+        "largestContentfulPaintMs": 241.625,
+        "largestContentfulPaintDisplay": "0.2 s",
+        "cumulativeLayoutShift": 0,
+        "cumulativeLayoutShiftDisplay": "0",
+        "totalBlockingTimeMs": 0,
+        "totalBlockingTimeDisplay": "0 ms",
+        "speedIndexMs": 241.625,
+        "interactiveMs": 241.625
+      },
+      "lcpElement": {
+        "selector": "main#main > section.hero > div.container > h1#hero-title",
+        "label": "Fast, minimal WordPress experiences."
+      },
+      "lcpPhasesMs": [
+        {
+          "phase": "TTFB",
+          "timingMs": 120.8125,
+          "percent": "50%"
+        },
+        {
+          "phase": "Load Delay",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Load Time",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Render Delay",
+          "timingMs": 120.8125,
+          "percent": "50%"
+        }
+      ],
+      "lcpLazyLoadedScore": null,
+      "renderBlocking": [
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/js/main.js?ver=1.0",
+          "wastedMs": 81
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0",
+          "wastedMs": 81
+        }
+      ],
+      "runWarnings": []
+    },
+    "post-mobile": {
+      "file": "post-mobile.json",
+      "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+      "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+      "lighthouseVersion": "12.8.2",
+      "fetchTime": "2026-12-05T05:00:22.561Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 902.0653,
+        "largestContentfulPaintMs": 902.0653,
+        "largestContentfulPaintDisplay": "0.9 s",
+        "cumulativeLayoutShift": 0,
+        "cumulativeLayoutShiftDisplay": "0",
+        "totalBlockingTimeMs": 0,
+        "totalBlockingTimeDisplay": "0 ms",
+        "speedIndexMs": 902.0653,
+        "interactiveMs": 902.0653
+      },
+      "lcpElement": {
+        "selector": "section.container > article#post-5 > div.entry-content > p",
+        "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+      },
+      "lcpPhasesMs": [
+        {
+          "phase": "TTFB",
+          "timingMs": 451.03265,
+          "percent": "50%"
+        },
+        {
+          "phase": "Load Delay",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Load Time",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Render Delay",
+          "timingMs": 451.03265,
+          "percent": "50%"
+        }
+      ],
+      "lcpLazyLoadedScore": null,
+      "renderBlocking": [
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/js/main.js?ver=1.0",
+          "wastedMs": 301
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0",
+          "wastedMs": 301
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0",
+          "wastedMs": 151
+        }
+      ],
+      "runWarnings": []
+    },
+    "post-desktop": {
+      "file": "post-desktop.json",
+      "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+      "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+      "lighthouseVersion": "12.8.2",
+      "fetchTime": "2026-12-05T05:00:33.032Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "cpuSlowdownMultiplier": 1
+      },
+      "screenEmulation": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "firstContentfulPaintMs": 241.3429,
+        "largestContentfulPaintMs": 241.3429,
+        "largestContentfulPaintDisplay": "0.2 s",
+        "cumulativeLayoutShift": 0,
+        "cumulativeLayoutShiftDisplay": "0",
+        "totalBlockingTimeMs": 0,
+        "totalBlockingTimeDisplay": "0 ms",
+        "speedIndexMs": 241.3429,
+        "interactiveMs": 241.3429
+      },
+      "lcpElement": {
+        "selector": "section.container > article#post-5 > div.entry-content > p",
+        "label": "Lab data is a repeatable way to compare a theme before it reaches real users. T…"
+      },
+      "lcpPhasesMs": [
+        {
+          "phase": "TTFB",
+          "timingMs": 120.67145,
+          "percent": "50%"
+        },
+        {
+          "phase": "Load Delay",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Load Time",
+          "timingMs": 0,
+          "percent": "0%"
+        },
+        {
+          "phase": "Render Delay",
+          "timingMs": 120.67145,
+          "percent": "50%"
+        }
+      ],
+      "lcpLazyLoadedScore": null,
+      "renderBlocking": [
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/js/main.js?ver=1.0",
+          "wastedMs": 81
+        },
+        {
+          "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0",
+          "wastedMs": 81
+        }
+      ],
+      "runWarnings": []
+    }
+  },
+  "after": {
+    "home-mobile": [
+      {
+        "file": "r1-home-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:07:28.181Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 902.0809999999999,
+          "largestContentfulPaintMs": 902.0809999999999,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 902.0809999999999,
+          "interactiveMs": 902.0809999999999
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > img",
+          "label": "Stylized dashboard with performance metrics."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 451.0405,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 245.39788035512498,
+            "percent": "27%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 13.488251254122474,
+            "percent": "1%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 192.15436839075244,
+            "percent": "21%"
+          }
+        ],
+        "lcpLazyLoadedScore": 1,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r2-home-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:08:09.887Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 901.8136,
+          "largestContentfulPaintMs": 901.8136,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 901.8136,
+          "interactiveMs": 901.8136
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > img",
+          "label": "Stylized dashboard with performance metrics."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 450.9068,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 217.64404445854325,
+            "percent": "24%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 15.135088356498272,
+            "percent": "2%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 218.12766718495845,
+            "percent": "24%"
+          }
+        ],
+        "lcpLazyLoadedScore": 1,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r3-home-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:08:51.726Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 902.7998,
+          "largestContentfulPaintMs": 902.7998,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 902.7998,
+          "interactiveMs": 902.7998
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > img",
+          "label": "Stylized dashboard with performance metrics."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 451.3999,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 161.79357686717196,
+            "percent": "18%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 23.7320667207249,
+            "percent": "3%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 265.87425641210314,
+            "percent": "29%"
+          }
+        ],
+        "lcpLazyLoadedScore": 1,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          }
+        ],
+        "runWarnings": []
+      }
+    ],
+    "home-desktop": [
+      {
+        "file": "r1-home-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:07:38.641Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 242.24599999999998,
+          "largestContentfulPaintMs": 323.36899999999997,
+          "largestContentfulPaintDisplay": "0.3 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 242.24599999999998,
+          "interactiveMs": 323.36899999999997
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > h1#hero-title",
+          "label": "Fast, minimal WordPress experiences."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.123,
+            "percent": "37%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 202.24599999999998,
+            "percent": "63%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 81
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r2-home-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:08:20.322Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 243.97179999999997,
+          "largestContentfulPaintMs": 243.97179999999997,
+          "largestContentfulPaintDisplay": "0.2 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 243.97179999999997,
+          "interactiveMs": 243.97179999999997
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > h1#hero-title",
+          "label": "Fast, minimal WordPress experiences."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.9859,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 121.98589999999997,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 82
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r3-home-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/",
+        "finalUrl": "http://127.0.0.1:8080/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:09:02.305Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 242.32209999999998,
+          "largestContentfulPaintMs": 242.32209999999998,
+          "largestContentfulPaintDisplay": "0.2 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 242.32209999999998,
+          "interactiveMs": 242.32209999999998
+        },
+        "lcpElement": {
+          "selector": "main#main > section.hero > div.container > h1#hero-title",
+          "label": "Fast, minimal WordPress experiences."
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.16105,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 121.16104999999997,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 81
+          }
+        ],
+        "runWarnings": []
+      }
+    ],
+    "post-mobile": [
+      {
+        "file": "r1-post-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:07:49.014Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 901.7154,
+          "largestContentfulPaintMs": 901.7154,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 901.7154,
+          "interactiveMs": 901.7154
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 450.8577,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 450.8577,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r2-post-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:08:30.788Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 901.3696,
+          "largestContentfulPaintMs": 901.3696,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 901.3696,
+          "interactiveMs": 901.3696
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 450.6848,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 450.6848,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r3-post-mobile.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:09:12.732Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 902.0056,
+          "largestContentfulPaintMs": 902.0056,
+          "largestContentfulPaintDisplay": "0.9 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 902.0056,
+          "interactiveMs": 902.0056
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 451.0028,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 451.0028,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/style.css?ver=1.0.1",
+            "wastedMs": 151
+          },
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 301
+          }
+        ],
+        "runWarnings": []
+      }
+    ],
+    "post-desktop": [
+      {
+        "file": "r1-post-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:07:59.436Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 242.8752,
+          "largestContentfulPaintMs": 284.31280000000004,
+          "largestContentfulPaintDisplay": "0.3 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 242.8752,
+          "interactiveMs": 284.31280000000004
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.4376,
+            "percent": "43%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 162.87520000000004,
+            "percent": "57%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 81
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r2-post-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:08:41.300Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 242.45710000000003,
+          "largestContentfulPaintMs": 242.45710000000003,
+          "largestContentfulPaintDisplay": "0.2 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 242.45710000000003,
+          "interactiveMs": 242.45710000000003
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.22855,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 121.22855000000003,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 81
+          }
+        ],
+        "runWarnings": []
+      },
+      {
+        "file": "r3-post-desktop.json",
+        "requestedUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "finalUrl": "http://127.0.0.1:8080/measuring-core-web-vitals/",
+        "lighthouseVersion": "12.8.2",
+        "fetchTime": "2026-12-05T05:09:23.282Z",
+        "formFactor": "desktop",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "cpuSlowdownMultiplier": 1
+        },
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "firstContentfulPaintMs": 242.34199999999998,
+          "largestContentfulPaintMs": 242.34199999999998,
+          "largestContentfulPaintDisplay": "0.2 s",
+          "cumulativeLayoutShift": 0,
+          "cumulativeLayoutShiftDisplay": "0",
+          "totalBlockingTimeMs": 0,
+          "totalBlockingTimeDisplay": "0 ms",
+          "speedIndexMs": 242.34199999999998,
+          "interactiveMs": 242.342
+        },
+        "lcpElement": {
+          "selector": "section.container > article#post-5 > div.entry-content > p",
+          "label": "Largest Contentful Paint on a text-first article is often the heading or the fi…"
+        },
+        "lcpPhasesMs": [
+          {
+            "phase": "TTFB",
+            "timingMs": 121.171,
+            "percent": "50%"
+          },
+          {
+            "phase": "Load Delay",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Load Time",
+            "timingMs": 0,
+            "percent": "0%"
+          },
+          {
+            "phase": "Render Delay",
+            "timingMs": 121.17099999999998,
+            "percent": "50%"
+          }
+        ],
+        "lcpLazyLoadedScore": null,
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:8080/wp-content/themes/cwv-minimal/assets/css/main.css?ver=1.0.1",
+            "wastedMs": 81
+          }
+        ],
+        "runWarnings": []
+      }
+    ]
+  }
+}
