@@ -4,12 +4,12 @@ Theme URI: https://example.com/cwv-minimal
 Author: Manjeet Ahuja
 Author URI: https://example.com
 Description: Minimal WordPress theme scaffold focused on Core Web Vitals.
-Version: 1.0.0
+Version: 1.0.1
 Text Domain: cwv-minimal
 */
 
 :root {
-  --font-base: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --color-bg: #ffffff;
   --color-text: #1a1a1a;
   --color-accent: #2563eb;
@@ -33,11 +33,12 @@ body {
 
 a {
   color: var(--color-accent);
-  text-decoration: none;
+  text-underline-offset: 0.15em;
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+summary:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
@@ -50,6 +51,12 @@ button:focus-visible {
 .grid {
   display: grid;
   gap: var(--space-md);
+}
+
+.features .grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .btn {
